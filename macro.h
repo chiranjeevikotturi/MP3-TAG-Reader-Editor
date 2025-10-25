@@ -1,0 +1,7 @@
+
+#define HEADER_SIZE 10
+#define FRAME_ID_SIZE 4
+#define FRAME_HEADER_SIZE 10
+#define BUFFER_SIZE 1024
+
+
